@@ -1,0 +1,10 @@
+numpy>=1.26
+opencv-python>=4.9
+matplotlib>=3.8
+torch>=2.2
+torchvision>=0.17
+
+# Version 1: export to ONNX, then inference
+onnx>=1.16
+onnxscript>=0.1
+onnxruntime>=1.18
